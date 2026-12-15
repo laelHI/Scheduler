@@ -26,6 +26,7 @@ fun App() {
         var showContent by remember { mutableStateOf(false) }
         Column(
             modifier = Modifier
+                //.background(MaterialTheme.colorScheme.primaryContainer)
                 .background(MaterialTheme.colorScheme.primaryContainer)
                 .safeContentPadding()
                 .fillMaxSize(),
@@ -34,6 +35,7 @@ fun App() {
             Button(onClick = { showContent = !showContent }) {
                 Text("Click me!")
             }
+
             AnimatedVisibility(showContent) {
                 val greeting = remember { Greeting().greet() }
                 Column(
@@ -47,3 +49,6 @@ fun App() {
         }
     }
 }
+//fun Icon() {
+
+//}
